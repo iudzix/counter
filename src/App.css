@@ -1,0 +1,175 @@
+/* App.css */
+
+/* Universal box-sizing และการตั้งค่าพื้นฐาน */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* นำเข้าฟอนต์ Mitr */
+@import url('https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500&display=swap');
+
+/* การตั้งค่าสำหรับ body และ root element */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  font-family: 'Mitr', sans-serif;
+  background-color: #f0f2f5;
+  padding: 20px 0;
+  margin: 0;
+}
+
+/* สไตล์สำหรับ CourseForm */
+.course-form {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.course-form h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 400;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #f8f8f8;
+  transition: all 0.3s ease;
+  font-family: 'Mitr', sans-serif;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #8BC34A;
+  box-shadow: 0 0 5px rgba(139, 195, 74, 0.5);
+}
+
+.read-only-input {
+  background-color: #FFF9C4;
+  cursor: not-allowed;
+  color: #6c757d;
+  border-color: #ffe082;
+}
+
+.read-only-input:focus {
+  box-shadow: none;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 14px;
+  background-color: #8BC34A;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.submit-button:hover {
+  background-color: #689F38;
+}
+
+/* สไตล์สำหรับ CourseList และ CourseDrop */
+.course-list-container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.course-list-container h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-weight: 500;
+}
+
+.no-courses {
+  text-align: center;
+  color: #888;
+  font-style: italic;
+  font-size: 1.1em;
+}
+
+.course-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.course-item {
+  padding: 15px 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #FFF9C4;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.course-item p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.course-item p strong {
+  color: #555;
+  font-weight: 500;
+}
+
+.gpa-display {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.2em;
+  font-weight: 500;
+  color: #333;
+}
+
+.gpa-value {
+  color: #8BC34A;
+  font-weight: bold;
+  font-size: 1.5em;
+}
+
+.button-group {
+  text-align: right;
+  margin-top: 15px;
+}
+
+select {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-caret-down-fill" viewBox="0 0 16 16"><path d="M7.247 11.14c.145.163.362.163.507 0l4.747-5.222A.5.5 0 0 0 12 5.5H4a.5.5 0 0 0-.5 0L7.247 11.14z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+}
